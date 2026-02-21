@@ -1,0 +1,45 @@
+name: block_puzzle_game
+description: A Blockudoku-style puzzle game built with Flutter
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^5.0.0
+  confetti: ^0.7.0
+  shared_preferences: ^2.2.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ONLY ONE assets: SECTION - merge everything here
+  assets:
+    # Background images
+    - assets2/background/6051780744880905.jpg
+    - assets2/background/7036943162599675.jpg
+    - assets2/background/66357794502569697.jpg
+    - assets2/background/228628118579120184.jpg
+    
+    # Sound files
+    - assets/sounds/bubble-pop-02-293341.mp3
+    - assets/sounds/clear-combo-1-394489.mp3
+    - assets/sounds/clear-combo-5-394488.mp3
+    - assets/sounds/clear-combo-7-394494.mp3
+    - assets/sounds/CalmPuzzleIntro_FULL_SONG_MusicGPT.mp3
+    - assets/sounds/cinematic-sad-piano-melody-relax-music-258557.mp3
+    - assets/sounds/inside-you-162760.mp3
+    - assets/sounds/spring-game-305290.mp3
+    - assets/sounds/negative_beeps-6008.mp3
+    - assets/sounds/christmas-holidays-short-266637.mp3
